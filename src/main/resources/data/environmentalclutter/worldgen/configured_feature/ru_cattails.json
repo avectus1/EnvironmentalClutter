@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "environmentalclutter:water_plant",
+  "config": {
+    "block": "regions_unexplored:cattail",
+    "mode": "shore",
+    "tries": 96,
+    "xz_spread": 7
+  }
+}

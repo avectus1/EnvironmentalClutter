@@ -1,0 +1,10 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_covered",
+  "textures": {
+    "side": "regions_unexplored:block/pink_bioshroom_stem",
+    "end": "regions_unexplored:block/pink_bioshroom_stem_top",
+    "inside": "regions_unexplored:block/stripped_pink_bioshroom_stem",
+    "particle": "regions_unexplored:block/pink_bioshroom_stem",
+    "cover": "minecraft:block/snow"
+  }
+}

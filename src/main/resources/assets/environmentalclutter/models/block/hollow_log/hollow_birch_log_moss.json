@@ -1,0 +1,10 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_covered",
+  "textures": {
+    "side": "minecraft:block/birch_log",
+    "end": "minecraft:block/birch_log_top",
+    "inside": "minecraft:block/stripped_birch_log",
+    "particle": "minecraft:block/birch_log",
+    "cover": "minecraft:block/moss_block"
+  }
+}

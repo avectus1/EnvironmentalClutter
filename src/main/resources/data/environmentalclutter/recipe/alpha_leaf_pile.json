@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "leaf_pile",
+  "ingredients": [
+    {
+      "item": "regions_unexplored:alpha_leaves"
+    },
+    {
+      "item": "regions_unexplored:alpha_leaves"
+    }
+  ],
+  "result": {
+    "id": "environmentalclutter:alpha_leaf_pile",
+    "count": 4
+  }
+}

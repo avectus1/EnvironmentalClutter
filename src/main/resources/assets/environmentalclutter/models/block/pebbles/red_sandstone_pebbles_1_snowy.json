@@ -1,0 +1,7 @@
+{
+  "parent": "environmentalclutter:block/pebbles/pebbles_1_snowy",
+  "textures": {
+    "tex": "environmentalclutter:block/red_sandstone_pebbles",
+    "particle": "environmentalclutter:block/red_sandstone_pebbles"
+  }
+}

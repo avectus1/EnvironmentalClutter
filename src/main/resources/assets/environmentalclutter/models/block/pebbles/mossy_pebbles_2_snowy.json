@@ -1,0 +1,462 @@
+{
+  "credit": "Environmental Clutter",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": true,
+  "textures": {
+    "tex": "environmentalclutter:block/mossy_pebbles",
+    "overlay": "environmentalclutter:block/mossy_pebbles_overlay",
+    "particle": "environmentalclutter:block/mossy_pebbles",
+    "snow": "minecraft:block/snow"
+  },
+  "elements": [
+    {
+      "name": "snow",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#snow"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "down"
+        },
+        "north": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "south"
+        },
+        "east": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "east"
+        },
+        "west": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        2
+      ],
+      "to": [
+        7,
+        4,
+        7
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            6,
+            0,
+            11,
+            5
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_1"
+    },
+    {
+      "from": [
+        2,
+        2,
+        2
+      ],
+      "to": [
+        7,
+        4,
+        7
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            6,
+            0,
+            11,
+            5
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        }
+      },
+      "name": "stone_1_moss"
+    },
+    {
+      "from": [
+        8,
+        2,
+        7
+      ],
+      "to": [
+        14,
+        5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_2"
+    },
+    {
+      "from": [
+        8,
+        2,
+        7
+      ],
+      "to": [
+        14,
+        5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            11
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        }
+      },
+      "name": "stone_2_moss"
+    },
+    {
+      "from": [
+        3,
+        2,
+        11
+      ],
+      "to": [
+        6,
+        3,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_3"
+    },
+    {
+      "from": [
+        3,
+        2,
+        11
+      ],
+      "to": [
+        6,
+        3,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay",
+          "tintindex": 0
+        }
+      },
+      "name": "stone_3_moss"
+    }
+  ]
+}

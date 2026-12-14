@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:boreal_taiga",
+    "regions_unexplored:cold_boreal_taiga",
+    "regions_unexplored:golden_boreal_taiga",
+    "regions_unexplored:old_growth_boreal_taiga",
+    "regions_unexplored:old_growth_golden_boreal_taiga"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_larch_log"
+  ],
+  "step": "vegetal_decoration"
+}

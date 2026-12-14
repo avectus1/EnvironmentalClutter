@@ -1,0 +1,190 @@
+{
+  "credit": "Environmental Clutter",
+  "ambientocclusion": true,
+  "textures": {
+    "tex": "environmentalclutter:block/stone_pebbles",
+    "particle": "environmentalclutter:block/stone_pebbles"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        3
+      ],
+      "to": [
+        5,
+        2,
+        6
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            11,
+            8,
+            14,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            14,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            14,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            14,
+            10
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_1"
+    },
+    {
+      "from": [
+        10,
+        0,
+        2
+      ],
+      "to": [
+        13,
+        1,
+        5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_2"
+    },
+    {
+      "from": [
+        6,
+        0,
+        9
+      ],
+      "to": [
+        11,
+        2,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            6,
+            0,
+            11,
+            5
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_3"
+    }
+  ]
+}

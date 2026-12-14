@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:alpha_grove"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_alpha_log"
+  ],
+  "step": "vegetal_decoration"
+}

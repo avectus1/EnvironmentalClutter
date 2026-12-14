@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " L ",
+    "L L",
+    " L "
+  ],
+  "key": {
+    "L": {
+      "item": "regions_unexplored:magnolia_log"
+    }
+  },
+  "result": {
+    "id": "environmentalclutter:hollow_magnolia_log",
+    "count": 4
+  }
+}

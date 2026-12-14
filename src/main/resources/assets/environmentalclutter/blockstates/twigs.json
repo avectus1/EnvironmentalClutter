@@ -1,0 +1,252 @@
+{
+  "variants": {
+    "snowy=false,waterlogged=false": [
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4",
+        "y": 270
+      }
+    ],
+    "snowy=false,waterlogged=true": [
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4",
+        "y": 270
+      }
+    ],
+    "snowy=true,waterlogged=false": [
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy",
+        "y": 270
+      }
+    ],
+    "snowy=true,waterlogged=true": [
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_1_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_2_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_3_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/twigs/twigs_4_snowy",
+        "y": 270
+      }
+    ]
+  }
+}

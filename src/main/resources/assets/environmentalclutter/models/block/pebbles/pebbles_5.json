@@ -1,0 +1,130 @@
+{
+  "credit": "Environmental Clutter",
+  "ambientocclusion": true,
+  "textures": {
+    "tex": "environmentalclutter:block/stone_pebbles",
+    "particle": "environmentalclutter:block/stone_pebbles"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        9,
+        2,
+        9
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            6,
+            0,
+            11,
+            5
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            11,
+            10
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_1"
+    },
+    {
+      "from": [
+        11,
+        0,
+        11
+      ],
+      "to": [
+        13,
+        1,
+        13
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            0,
+            13,
+            2
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            11,
+            8,
+            13,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            13,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            13,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            13,
+            9
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_2"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "credit": "Environmental Clutter",
+  "render_type": "minecraft:cutout_mipped",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "#leaves"
+  },
+  "elements": [
+    {
+      "name": "ground_0",
+      "from": [
+        0,
+        0.1,
+        0
+      ],
+      "to": [
+        8,
+        0.1,
+        8
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            8,
+            0
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "ground_1",
+      "from": [
+        8,
+        0.15000000000000002,
+        0
+      ],
+      "to": [
+        16,
+        0.15000000000000002,
+        8
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            8,
+            16,
+            0
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "ground_2",
+      "from": [
+        0,
+        0.2,
+        8
+      ],
+      "to": [
+        8,
+        0.2,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            8,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "ground_3",
+      "from": [
+        8,
+        0.25,
+        8
+      ],
+      "to": [
+        16,
+        0.25,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            8,
+            16,
+            16
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            16,
+            16,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "slope_n",
+      "from": [
+        4,
+        0.4,
+        1.5
+      ],
+      "to": [
+        12,
+        0.4,
+        8.5
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            8,
+            16,
+            0
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          0.4,
+          1.5
+        ]
+      }
+    },
+    {
+      "name": "slope_s",
+      "from": [
+        4,
+        0.45,
+        7.5
+      ],
+      "to": [
+        12,
+        0.45,
+        14.5
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            8,
+            16,
+            0
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          0.45,
+          14.5
+        ]
+      }
+    },
+    {
+      "name": "slope_w",
+      "from": [
+        1.5,
+        0.5,
+        4
+      ],
+      "to": [
+        8.5,
+        0.5,
+        12
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            8,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          1.5,
+          0.5,
+          8
+        ]
+      }
+    },
+    {
+      "name": "slope_e",
+      "from": [
+        7.5,
+        0.55,
+        4
+      ],
+      "to": [
+        14.5,
+        0.55,
+        12
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            8,
+            16,
+            16
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            16,
+            16,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          14.5,
+          0.55,
+          8
+        ]
+      }
+    },
+    {
+      "name": "cap",
+      "from": [
+        4.5,
+        2.8,
+        4.5
+      ],
+      "to": [
+        11.5,
+        2.8,
+        11.5
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            8,
+            0
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          8,
+          2.8,
+          8
+        ]
+      }
+    },
+    {
+      "name": "loose_0",
+      "from": [
+        2,
+        1.1,
+        5
+      ],
+      "to": [
+        8,
+        1.1,
+        11
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            8,
+            16,
+            16
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            16,
+            16,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          5,
+          1.1,
+          8
+        ]
+      }
+    },
+    {
+      "name": "loose_1",
+      "from": [
+        9,
+        1.4,
+        10
+      ],
+      "to": [
+        15,
+        1.4,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            8,
+            8
+          ],
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          12,
+          1.4,
+          13
+        ]
+      }
+    }
+  ]
+}

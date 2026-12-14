@@ -1,0 +1,9 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_small_mossy",
+  "textures": {
+    "side": "regions_unexplored:block/bamboo_log",
+    "end": "regions_unexplored:block/bamboo_log",
+    "inside": "regions_unexplored:block/bamboo_log",
+    "particle": "regions_unexplored:block/bamboo_log"
+  }
+}

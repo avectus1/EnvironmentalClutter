@@ -1,0 +1,9 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_mossy",
+  "textures": {
+    "side": "regions_unexplored:block/cobalt_log",
+    "end": "regions_unexplored:block/cobalt_log_top",
+    "inside": "regions_unexplored:block/stripped_cobalt_log",
+    "particle": "regions_unexplored:block/cobalt_log"
+  }
+}

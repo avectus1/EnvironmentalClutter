@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:jungle",
+    "minecraft:sparse_jungle",
+    "minecraft:bamboo_jungle"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_jungle_log"
+  ],
+  "step": "vegetal_decoration"
+}

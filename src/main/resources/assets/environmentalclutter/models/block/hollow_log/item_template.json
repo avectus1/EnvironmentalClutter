@@ -1,0 +1,138 @@
+{
+  "credit": "Environmental Clutter",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": true,
+  "textures": {
+    "particle": "#side"
+  },
+  "elements": [
+    {
+      "name": "north_wall",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#inside"
+        },
+        "east": {
+          "texture": "#side",
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#side",
+          "rotation": 90
+        },
+        "north": {
+          "texture": "#end"
+        },
+        "south": {
+          "texture": "#end"
+        }
+      }
+    },
+    {
+      "name": "south_wall",
+      "from": [
+        0,
+        14,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#side"
+        },
+        "down": {
+          "texture": "#inside"
+        },
+        "east": {
+          "texture": "#side",
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#side",
+          "rotation": 90
+        },
+        "north": {
+          "texture": "#end"
+        },
+        "south": {
+          "texture": "#end"
+        }
+      }
+    },
+    {
+      "name": "west_wall",
+      "from": [
+        0,
+        2,
+        0
+      ],
+      "to": [
+        2,
+        14,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#side",
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#inside",
+          "rotation": 90
+        },
+        "north": {
+          "texture": "#end"
+        },
+        "south": {
+          "texture": "#end"
+        }
+      }
+    },
+    {
+      "name": "east_wall",
+      "from": [
+        14,
+        2,
+        0
+      ],
+      "to": [
+        16,
+        14,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#side",
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#inside",
+          "rotation": 90
+        },
+        "north": {
+          "texture": "#end"
+        },
+        "south": {
+          "texture": "#end"
+        }
+      }
+    }
+  ]
+}

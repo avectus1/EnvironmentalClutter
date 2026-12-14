@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:tropics"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_palm_log"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "environmentalclutter:ground_clutter",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "weight": 5,
+          "data": {
+            "Name": "environmentalclutter:beach_pebbles",
+            "Properties": {
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "environmentalclutter:stone_pebbles",
+            "Properties": {
+              "waterlogged": "false"
+            }
+          }
+        }
+      ]
+    },
+    "tries": 4,
+    "xz_spread": 7,
+    "allow_underwater": false,
+    "land_ground": "environmentalclutter:beach_pebble_ground"
+  }
+}

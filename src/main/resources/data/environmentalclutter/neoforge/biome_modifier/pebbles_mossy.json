@@ -1,0 +1,31 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      {
+        "type": "neoforge:or",
+        "values": [
+          "#c:is_swamp",
+          "minecraft:old_growth_pine_taiga",
+          "minecraft:old_growth_spruce_taiga",
+          "minecraft:dark_forest"
+        ]
+      },
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#c:is_snowy",
+            "#c:is_icy"
+          ]
+        }
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:pebbles_mossy"
+  ],
+  "step": "vegetal_decoration"
+}

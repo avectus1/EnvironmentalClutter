@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " L ",
+    "L L",
+    " L "
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:jungle_log"
+    }
+  },
+  "result": {
+    "id": "environmentalclutter:hollow_jungle_log",
+    "count": 4
+  }
+}

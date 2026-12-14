@@ -1,0 +1,31 @@
+{
+  "type": "environmentalclutter:ground_clutter",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "weight": 5,
+          "data": {
+            "Name": "environmentalclutter:mossy_pebbles",
+            "Properties": {
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "environmentalclutter:stone_pebbles",
+            "Properties": {
+              "waterlogged": "false"
+            }
+          }
+        }
+      ]
+    },
+    "tries": 5,
+    "xz_spread": 6,
+    "allow_underwater": false
+  }
+}

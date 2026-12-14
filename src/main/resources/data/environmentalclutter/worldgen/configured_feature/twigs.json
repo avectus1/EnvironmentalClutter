@@ -1,0 +1,18 @@
+{
+  "type": "environmentalclutter:ground_clutter",
+  "config": {
+    "to_place": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "environmentalclutter:twigs",
+        "Properties": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    "tries": 4,
+    "xz_spread": 7,
+    "allow_underwater": false,
+    "land_ground": "environmentalclutter:twig_ground"
+  }
+}

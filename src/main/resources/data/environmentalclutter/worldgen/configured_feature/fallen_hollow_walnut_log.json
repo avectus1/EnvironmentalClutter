@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ecologics"
+    }
+  ],
+  "type": "environmentalclutter:fallen_hollow_log",
+  "config": {
+    "log": {
+      "Name": "environmentalclutter:hollow_walnut_log",
+      "Properties": {
+        "axis": "x",
+        "mossy": "false",
+        "cover": "none",
+        "connected_pos": "false",
+        "connected_neg": "false"
+      }
+    },
+    "min_length": 3,
+    "max_length": 4,
+    "decoration_chance": 0.25,
+    "inside_moss_chance": 0.5,
+    "top_moss_chance": 0.45,
+    "near_block": "ecologics:walnut_log",
+    "near_radius": 7
+  }
+}

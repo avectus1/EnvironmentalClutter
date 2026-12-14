@@ -1,0 +1,23 @@
+# Gradle / build
+.gradle/
+build/
+run/
+runs/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:stony_shore"
+  ],
+  "features": [
+    "environmentalclutter:pebbles_gravel_shore"
+  ],
+  "step": "vegetal_decoration"
+}

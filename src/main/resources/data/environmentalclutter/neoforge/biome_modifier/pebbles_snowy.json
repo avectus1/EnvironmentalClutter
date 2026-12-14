@@ -1,0 +1,30 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      {
+        "type": "neoforge:or",
+        "values": [
+          "#c:is_snowy",
+          "#c:is_icy"
+        ]
+      },
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_beach",
+            "#minecraft:is_river"
+          ]
+        }
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:pebbles_snowy"
+  ],
+  "step": "vegetal_decoration"
+}

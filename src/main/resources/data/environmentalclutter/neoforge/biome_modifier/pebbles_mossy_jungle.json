@@ -1,0 +1,23 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_jungle",
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#c:is_snowy",
+            "#c:is_icy"
+          ]
+        }
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:pebbles_mossy_jungle"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "environmentalclutter:leaf_cobweb",
+  "config": {
+    "probability": 0.1
+  }
+}

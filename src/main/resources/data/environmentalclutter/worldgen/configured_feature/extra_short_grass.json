@@ -1,0 +1,14 @@
+{
+  "type": "environmentalclutter:ground_clutter",
+  "config": {
+    "to_place": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:short_grass"
+      }
+    },
+    "tries": 96,
+    "xz_spread": 7,
+    "allow_underwater": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:maple_forest",
+    "regions_unexplored:autumnal_maple_forest",
+    "regions_unexplored:windswept_maple_forest",
+    "regions_unexplored:temperate_grove"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_maple_log"
+  ],
+  "step": "vegetal_decoration"
+}

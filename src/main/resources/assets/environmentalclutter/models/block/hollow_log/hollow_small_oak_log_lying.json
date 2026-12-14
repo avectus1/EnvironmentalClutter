@@ -1,0 +1,9 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_small_lying",
+  "textures": {
+    "side": "regions_unexplored:block/small_oak_log",
+    "end": "regions_unexplored:block/small_oak_log",
+    "inside": "regions_unexplored:block/stripped_small_oak_log",
+    "particle": "regions_unexplored:block/small_oak_log"
+  }
+}

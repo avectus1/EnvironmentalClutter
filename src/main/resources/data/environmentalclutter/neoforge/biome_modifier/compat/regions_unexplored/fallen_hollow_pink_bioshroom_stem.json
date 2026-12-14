@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:fungal_fen"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_pink_bioshroom_stem"
+  ],
+  "step": "vegetal_decoration"
+}

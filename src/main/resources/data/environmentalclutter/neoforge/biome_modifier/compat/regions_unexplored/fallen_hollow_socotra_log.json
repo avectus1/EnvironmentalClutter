@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:dry_bushland",
+    "regions_unexplored:outback"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_socotra_log"
+  ],
+  "step": "vegetal_decoration"
+}

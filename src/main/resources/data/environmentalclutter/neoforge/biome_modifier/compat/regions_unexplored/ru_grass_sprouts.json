@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#c:is_mushroom",
+            "minecraft:snowy_plains"
+          ]
+        }
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:ru_grass_sprouts"
+  ],
+  "step": "vegetal_decoration"
+}

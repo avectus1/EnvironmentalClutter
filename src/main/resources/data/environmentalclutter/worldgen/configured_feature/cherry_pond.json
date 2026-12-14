@@ -1,0 +1,15 @@
+{
+  "type": "environmentalclutter:pond",
+  "config": {
+    "floating": "regions_unexplored:duckweed",
+    "floating_chance": 0.3,
+    "bridge_chance": 0.0,
+    "bridge_slab": "minecraft:oak_slab",
+    "bridge_fence": "minecraft:oak_fence",
+    "min_radius": 3,
+    "max_radius": 5,
+    "floating_pile": "environmentalclutter:cherry_leaf_pile",
+    "floating_pile_min": 2,
+    "floating_pile_max": 3
+  }
+}

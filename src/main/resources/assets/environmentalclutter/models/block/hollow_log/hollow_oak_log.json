@@ -1,0 +1,9 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template",
+  "textures": {
+    "side": "minecraft:block/oak_log",
+    "end": "minecraft:block/oak_log_top",
+    "inside": "minecraft:block/stripped_oak_log",
+    "particle": "minecraft:block/oak_log"
+  }
+}

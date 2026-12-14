@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:rocky_meadow",
+    "regions_unexplored:chalk_cliffs",
+    "regions_unexplored:spires",
+    "regions_unexplored:pine_slopes"
+  ],
+  "features": [
+    "environmentalclutter:pebbles_mountain_ru"
+  ],
+  "step": "vegetal_decoration"
+}

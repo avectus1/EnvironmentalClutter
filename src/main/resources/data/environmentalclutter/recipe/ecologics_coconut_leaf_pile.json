@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ecologics"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "leaf_pile",
+  "ingredients": [
+    {
+      "item": "ecologics:coconut_leaves"
+    },
+    {
+      "item": "ecologics:coconut_leaves"
+    }
+  ],
+  "result": {
+    "id": "environmentalclutter:ecologics_coconut_leaf_pile",
+    "count": 4
+  }
+}

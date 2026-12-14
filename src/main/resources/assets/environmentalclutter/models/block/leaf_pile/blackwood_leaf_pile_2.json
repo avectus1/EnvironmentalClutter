@@ -1,0 +1,6 @@
+{
+  "parent": "environmentalclutter:block/leaf_pile/template_2",
+  "textures": {
+    "leaves": "regions_unexplored:block/blackwood_leaves"
+  }
+}

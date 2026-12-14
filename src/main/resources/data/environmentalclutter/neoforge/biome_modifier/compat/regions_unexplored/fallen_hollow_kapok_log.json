@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:rainforest",
+    "regions_unexplored:sparse_rainforest"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_kapok_log"
+  ],
+  "step": "vegetal_decoration"
+}

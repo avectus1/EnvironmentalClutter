@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:pine_taiga",
+    "regions_unexplored:pine_slopes",
+    "regions_unexplored:frozen_pine_taiga",
+    "regions_unexplored:mountains",
+    "regions_unexplored:towering_cliffs",
+    "regions_unexplored:icy_heights"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_pine_log"
+  ],
+  "step": "vegetal_decoration"
+}

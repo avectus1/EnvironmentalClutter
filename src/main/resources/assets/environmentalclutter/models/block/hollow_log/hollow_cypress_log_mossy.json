@@ -1,0 +1,9 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_mossy",
+  "textures": {
+    "side": "regions_unexplored:block/cypress_log",
+    "end": "regions_unexplored:block/cypress_log_top",
+    "inside": "regions_unexplored:block/stripped_cypress_log",
+    "particle": "regions_unexplored:block/cypress_log"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "credit": "Environmental Clutter",
+  "ambientocclusion": true,
+  "textures": {
+    "tex": "environmentalclutter:block/stone_pebbles",
+    "particle": "environmentalclutter:block/stone_pebbles",
+    "snow": "minecraft:block/snow"
+  },
+  "elements": [
+    {
+      "name": "snow",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#snow"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "down"
+        },
+        "north": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "south"
+        },
+        "east": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "east"
+        },
+        "west": {
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ],
+          "texture": "#snow",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        2,
+        5
+      ],
+      "to": [
+        11,
+        6,
+        11
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_1"
+    },
+    {
+      "from": [
+        1,
+        2,
+        12
+      ],
+      "to": [
+        4,
+        3,
+        15
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#tex"
+        },
+        "north": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_2"
+    }
+  ]
+}

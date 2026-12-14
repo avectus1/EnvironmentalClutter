@@ -1,0 +1,11 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_overlay_covered",
+  "textures": {
+    "side": "regions_unexplored:block/eucalyptus_log",
+    "end": "regions_unexplored:block/eucalyptus_log_top",
+    "inside": "regions_unexplored:block/stripped_eucalyptus_log",
+    "particle": "regions_unexplored:block/eucalyptus_log",
+    "overlay": "regions_unexplored:block/eucalyptus_log_overlay",
+    "cover": "minecraft:block/moss_block"
+  }
+}

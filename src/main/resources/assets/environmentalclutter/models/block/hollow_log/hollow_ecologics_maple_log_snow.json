@@ -1,0 +1,10 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_covered",
+  "textures": {
+    "side": "ecologics:block/maple_log",
+    "end": "ecologics:block/maple_log_top",
+    "inside": "ecologics:block/stripped_maple_log",
+    "particle": "ecologics:block/maple_log",
+    "cover": "minecraft:block/snow"
+  }
+}

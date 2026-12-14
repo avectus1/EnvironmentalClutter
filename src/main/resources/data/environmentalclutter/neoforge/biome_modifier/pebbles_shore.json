@@ -1,0 +1,23 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      {
+        "type": "neoforge:or",
+        "values": [
+          "#minecraft:is_beach",
+          "#minecraft:is_river"
+        ]
+      },
+      {
+        "type": "neoforge:not",
+        "value": "#environmentalclutter:no_beach_pebbles"
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:pebbles_shore"
+  ],
+  "step": "vegetal_decoration"
+}

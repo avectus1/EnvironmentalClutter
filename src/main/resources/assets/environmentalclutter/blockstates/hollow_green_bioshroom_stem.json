@@ -1,0 +1,75 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "y"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_green_bioshroom_stem"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "cover": "none"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_green_bioshroom_stem",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "cover": "moss"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_green_bioshroom_stem_moss",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "cover": "snow"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_green_bioshroom_stem_snow",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "cover": "none"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_green_bioshroom_stem",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "cover": "moss"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_green_bioshroom_stem_moss",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "cover": "snow"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_green_bioshroom_stem_snow",
+        "x": 90,
+        "y": 90
+      }
+    }
+  ]
+}

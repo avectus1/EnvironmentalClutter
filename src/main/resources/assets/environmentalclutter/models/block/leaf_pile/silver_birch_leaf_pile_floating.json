@@ -1,0 +1,6 @@
+{
+  "parent": "environmentalclutter:block/leaf_pile/template_floating",
+  "textures": {
+    "leaves": "regions_unexplored:block/silver_birch_leaves"
+  }
+}

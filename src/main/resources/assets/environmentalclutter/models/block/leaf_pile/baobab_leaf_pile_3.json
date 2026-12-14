@@ -1,0 +1,6 @@
+{
+  "parent": "environmentalclutter:block/leaf_pile/template_3",
+  "textures": {
+    "leaves": "regions_unexplored:block/baobab_leaves"
+  }
+}

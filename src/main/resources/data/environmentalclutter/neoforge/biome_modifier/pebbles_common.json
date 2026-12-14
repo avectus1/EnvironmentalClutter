@@ -1,0 +1,37 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            {
+              "type": "neoforge:or",
+              "values": [
+                "#c:is_desert",
+                "#minecraft:is_badlands",
+                "#minecraft:is_beach",
+                "#minecraft:is_river",
+                "#minecraft:is_ocean",
+                "#c:is_snowy",
+                "#c:is_icy",
+                "#c:is_mushroom"
+              ]
+            },
+            "#minecraft:is_jungle",
+            "#c:is_swamp",
+            "#minecraft:is_mountain"
+          ]
+        }
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:pebbles_common"
+  ],
+  "step": "vegetal_decoration"
+}

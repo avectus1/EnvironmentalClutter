@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "environmentalclutter:stone_pebbles",
+    "environmentalclutter:beach_pebbles",
+    "environmentalclutter:mossy_pebbles",
+    "environmentalclutter:red_sandstone_pebbles",
+    "environmentalclutter:twigs",
+    "environmentalclutter:snowy_pebbles"
+  ]
+}

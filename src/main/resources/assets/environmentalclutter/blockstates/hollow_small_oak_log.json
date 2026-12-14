@@ -1,0 +1,31 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "y"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_small_oak_log"
+      }
+    },
+    {
+      "when": {
+        "axis": "z"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_small_oak_log_lying",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x"
+      },
+      "apply": {
+        "model": "environmentalclutter:block/hollow_log/hollow_small_oak_log_lying",
+        "x": 90,
+        "y": 90
+      }
+    }
+  ]
+}

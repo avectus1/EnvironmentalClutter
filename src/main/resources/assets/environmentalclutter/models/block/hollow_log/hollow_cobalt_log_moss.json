@@ -1,0 +1,10 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_covered",
+  "textures": {
+    "side": "regions_unexplored:block/cobalt_log",
+    "end": "regions_unexplored:block/cobalt_log_top",
+    "inside": "regions_unexplored:block/stripped_cobalt_log",
+    "particle": "regions_unexplored:block/cobalt_log",
+    "cover": "minecraft:block/moss_block"
+  }
+}

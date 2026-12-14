@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      [
+        "regions_unexplored:redwoods",
+        "regions_unexplored:sparse_redwoods",
+        "regions_unexplored:old_growth_forest",
+        "regions_unexplored:willow_forest",
+        "regions_unexplored:old_growth_boreal_taiga",
+        "regions_unexplored:old_growth_golden_boreal_taiga",
+        "regions_unexplored:temperate_grove",
+        "regions_unexplored:magnolia_woodland"
+      ],
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#c:is_snowy",
+            "#c:is_icy"
+          ]
+        }
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:pebbles_mossy_ru"
+  ],
+  "step": "vegetal_decoration"
+}

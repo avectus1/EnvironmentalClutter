@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    "environmentalclutter:hollow_oak_log",
+    "environmentalclutter:hollow_spruce_log",
+    "environmentalclutter:hollow_birch_log",
+    "environmentalclutter:hollow_jungle_log",
+    "environmentalclutter:hollow_acacia_log",
+    "environmentalclutter:hollow_dark_oak_log",
+    "environmentalclutter:hollow_mangrove_log",
+    "environmentalclutter:hollow_cherry_log",
+    {
+      "id": "environmentalclutter:hollow_baobab_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_blackwood_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_cypress_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_dead_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_eucalyptus_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_kapok_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_larch_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_magnolia_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_maple_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_palm_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_pine_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_redwood_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_willow_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_silver_birch_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_alpha_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_ashen_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_joshua_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_socotra_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_wisteria_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_bamboo_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_small_oak_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_brimwood_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_cobalt_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_blue_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_green_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_pink_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_yellow_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_walnut_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_coconut_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_azalea_log",
+      "required": false
+    },
+    {
+      "id": "environmentalclutter:hollow_ecologics_maple_log",
+      "required": false
+    }
+  ]
+}

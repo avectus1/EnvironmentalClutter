@@ -1,0 +1,10 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template_covered",
+  "textures": {
+    "side": "regions_unexplored:block/willow_log",
+    "end": "regions_unexplored:block/willow_log_top",
+    "inside": "regions_unexplored:block/stripped_willow_log",
+    "particle": "regions_unexplored:block/willow_log",
+    "cover": "minecraft:block/moss_block"
+  }
+}

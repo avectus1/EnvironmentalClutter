@@ -1,0 +1,198 @@
+{
+  "type": "environmentalclutter:leaf_pile",
+  "config": {
+    "mappings": [
+      {
+        "leaves": "minecraft:oak_leaves",
+        "pile": "environmentalclutter:oak_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:spruce_leaves",
+        "pile": "environmentalclutter:spruce_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:birch_leaves",
+        "pile": "environmentalclutter:birch_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:jungle_leaves",
+        "pile": "environmentalclutter:jungle_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:acacia_leaves",
+        "pile": "environmentalclutter:acacia_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:dark_oak_leaves",
+        "pile": "environmentalclutter:dark_oak_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:mangrove_leaves",
+        "pile": "environmentalclutter:mangrove_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:cherry_leaves",
+        "pile": "environmentalclutter:cherry_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:azalea_leaves",
+        "pile": "environmentalclutter:azalea_leaf_pile"
+      },
+      {
+        "leaves": "minecraft:flowering_azalea_leaves",
+        "pile": "environmentalclutter:flowering_azalea_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:alpha_leaves",
+        "pile": "environmentalclutter:alpha_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:ashen_leaves",
+        "pile": "environmentalclutter:ashen_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:bamboo_leaves",
+        "pile": "environmentalclutter:bamboo_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:baobab_leaves",
+        "pile": "environmentalclutter:baobab_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:blackwood_leaves",
+        "pile": "environmentalclutter:blackwood_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:blue_magnolia_leaves",
+        "pile": "environmentalclutter:blue_magnolia_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:brimwood_leaves",
+        "pile": "environmentalclutter:brimwood_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:cypress_leaves",
+        "pile": "environmentalclutter:cypress_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:dead_leaves",
+        "pile": "environmentalclutter:dead_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:dead_pine_leaves",
+        "pile": "environmentalclutter:dead_pine_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:eucalyptus_leaves",
+        "pile": "environmentalclutter:eucalyptus_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:golden_larch_leaves",
+        "pile": "environmentalclutter:golden_larch_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:kapok_leaves",
+        "pile": "environmentalclutter:kapok_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:larch_leaves",
+        "pile": "environmentalclutter:larch_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:lavender_wisteria_leaves",
+        "pile": "environmentalclutter:lavender_wisteria_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:magnolia_leaves",
+        "pile": "environmentalclutter:magnolia_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:maple_leaves",
+        "pile": "environmentalclutter:maple_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:orange_maple_leaves",
+        "pile": "environmentalclutter:orange_maple_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:palm_leaves",
+        "pile": "environmentalclutter:palm_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:pine_leaves",
+        "pile": "environmentalclutter:pine_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:pink_magnolia_leaves",
+        "pile": "environmentalclutter:pink_magnolia_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:red_maple_leaves",
+        "pile": "environmentalclutter:red_maple_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:redwood_leaves",
+        "pile": "environmentalclutter:redwood_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:salmon_wisteria_leaves",
+        "pile": "environmentalclutter:salmon_wisteria_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:silver_birch_leaves",
+        "pile": "environmentalclutter:silver_birch_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:sky_wisteria_leaves",
+        "pile": "environmentalclutter:sky_wisteria_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:socotra_leaves",
+        "pile": "environmentalclutter:socotra_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:white_magnolia_leaves",
+        "pile": "environmentalclutter:white_magnolia_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:willow_leaves",
+        "pile": "environmentalclutter:willow_leaf_pile"
+      },
+      {
+        "leaves": "ecologics:coconut_leaves",
+        "pile": "environmentalclutter:ecologics_coconut_leaf_pile"
+      },
+      {
+        "leaves": "ecologics:green_maple_leaves",
+        "pile": "environmentalclutter:ecologics_green_maple_leaf_pile"
+      },
+      {
+        "leaves": "ecologics:orange_maple_leaves",
+        "pile": "environmentalclutter:ecologics_orange_maple_leaf_pile"
+      },
+      {
+        "leaves": "ecologics:red_maple_leaves",
+        "pile": "environmentalclutter:ecologics_red_maple_leaf_pile"
+      },
+      {
+        "leaves": "ecologics:walnut_leaves",
+        "pile": "environmentalclutter:ecologics_walnut_leaf_pile"
+      },
+      {
+        "leaves": "ecologics:yellow_maple_leaves",
+        "pile": "environmentalclutter:ecologics_yellow_maple_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:apple_oak_leaves",
+        "pile": "environmentalclutter:oak_leaf_pile"
+      },
+      {
+        "leaves": "regions_unexplored:flowering_leaves",
+        "pile": "environmentalclutter:oak_leaf_pile"
+      }
+    ],
+    "tries": 6,
+    "xz_spread": 5,
+    "canopy_search": 24
+  }
+}

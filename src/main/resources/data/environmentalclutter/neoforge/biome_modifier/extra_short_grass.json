@@ -1,0 +1,23 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#c:is_mushroom",
+            "minecraft:snowy_plains"
+          ]
+        }
+      }
+    ]
+  },
+  "features": [
+    "environmentalclutter:extra_short_grass"
+  ],
+  "step": "vegetal_decoration"
+}

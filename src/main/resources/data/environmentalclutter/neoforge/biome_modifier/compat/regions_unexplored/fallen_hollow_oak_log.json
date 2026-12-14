@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:deciduous_forest",
+    "regions_unexplored:cold_deciduous_forest",
+    "regions_unexplored:old_growth_forest",
+    "regions_unexplored:fen",
+    "regions_unexplored:orchard"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_oak_log_ru"
+  ],
+  "step": "vegetal_decoration"
+}

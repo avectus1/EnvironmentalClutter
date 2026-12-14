@@ -1,0 +1,235 @@
+{
+  "credit": "Environmental Clutter",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": true,
+  "textures": {
+    "tex": "environmentalclutter:block/stone_pebbles",
+    "overlay": "environmentalclutter:block/snowy_pebbles_overlay",
+    "snow": "minecraft:block/snow",
+    "particle": "environmentalclutter:block/stone_pebbles"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        4,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_1"
+    },
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        4,
+        11
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": "#snow"
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#overlay"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#overlay"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#overlay"
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            12
+          ],
+          "texture": "#overlay"
+        }
+      },
+      "name": "stone_1_snow"
+    },
+    {
+      "from": [
+        1,
+        0,
+        12
+      ],
+      "to": [
+        4,
+        1,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "stone_2"
+    },
+    {
+      "from": [
+        1,
+        0,
+        12
+      ],
+      "to": [
+        4,
+        1,
+        15
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            0,
+            14,
+            3
+          ],
+          "texture": "#snow"
+        },
+        "north": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay"
+        },
+        "south": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay"
+        },
+        "east": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            14,
+            9
+          ],
+          "texture": "#overlay"
+        }
+      },
+      "name": "stone_2_snow"
+    }
+  ]
+}

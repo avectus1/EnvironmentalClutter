@@ -1,0 +1,6 @@
+{
+  "parent": "environmentalclutter:block/leaf_pile/template_3",
+  "textures": {
+    "leaves": "minecraft:block/cherry_leaves"
+  }
+}

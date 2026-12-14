@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "floating=false": [
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_1"
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_1",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_1",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_1",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_2"
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_2",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_2",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_2",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_3"
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_3",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_3",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_3",
+        "y": 270
+      }
+    ],
+    "floating=true": [
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_floating"
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_floating",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_floating",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/leaf_pile/salmon_wisteria_leaf_pile_floating",
+        "y": 270
+      }
+    ]
+  }
+}

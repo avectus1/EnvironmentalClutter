@@ -1,0 +1,6 @@
+{
+  "parent": "environmentalclutter:block/leaf_pile/template_floating",
+  "textures": {
+    "leaves": "regions_unexplored:block/dead_pine_leaves"
+  }
+}

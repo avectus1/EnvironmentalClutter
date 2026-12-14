@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:gravel_beach"
+  ],
+  "features": [
+    "environmentalclutter:pebbles_gravel_beach_ru"
+  ],
+  "step": "vegetal_decoration"
+}

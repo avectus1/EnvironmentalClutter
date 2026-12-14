@@ -1,0 +1,492 @@
+{
+  "variants": {
+    "snowy=false,waterlogged=false": [
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8",
+        "y": 270
+      }
+    ],
+    "snowy=false,waterlogged=true": [
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8",
+        "y": 270
+      }
+    ],
+    "snowy=true,waterlogged=false": [
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy",
+        "y": 270
+      }
+    ],
+    "snowy=true,waterlogged=true": [
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_1_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_2_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_3_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_4_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_5_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_6_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_7_snowy",
+        "y": 270
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy"
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy",
+        "y": 90
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy",
+        "y": 180
+      },
+      {
+        "model": "environmentalclutter:block/pebbles/pebbles_8_snowy",
+        "y": 270
+      }
+    ]
+  }
+}

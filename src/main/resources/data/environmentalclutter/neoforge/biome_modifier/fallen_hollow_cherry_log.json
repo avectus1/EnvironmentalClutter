@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:cherry_grove"
+  ],
+  "features": [
+    "environmentalclutter:fallen_hollow_cherry_log"
+  ],
+  "step": "vegetal_decoration"
+}

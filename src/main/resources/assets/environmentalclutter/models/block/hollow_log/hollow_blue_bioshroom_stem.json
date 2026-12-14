@@ -1,0 +1,9 @@
+{
+  "parent": "environmentalclutter:block/hollow_log/template",
+  "textures": {
+    "side": "regions_unexplored:block/blue_bioshroom_stem",
+    "end": "regions_unexplored:block/blue_bioshroom_stem_top",
+    "inside": "regions_unexplored:block/stripped_blue_bioshroom_stem",
+    "particle": "regions_unexplored:block/blue_bioshroom_stem"
+  }
+}

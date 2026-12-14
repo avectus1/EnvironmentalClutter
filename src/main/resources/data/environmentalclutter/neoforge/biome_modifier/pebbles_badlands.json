@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_badlands",
+  "features": [
+    "environmentalclutter:pebbles_badlands"
+  ],
+  "step": "vegetal_decoration"
+}

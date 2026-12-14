@@ -1,0 +1,6 @@
+{
+  "parent": "environmentalclutter:block/leaf_pile/template_1",
+  "textures": {
+    "leaves": "minecraft:block/azalea_leaves"
+  }
+}

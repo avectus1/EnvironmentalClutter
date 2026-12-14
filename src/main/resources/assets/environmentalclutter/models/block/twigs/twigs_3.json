@@ -1,0 +1,361 @@
+{
+  "credit": "Environmental Clutter",
+  "ambientocclusion": true,
+  "textures": {
+    "tex": "minecraft:block/oak_log",
+    "end": "minecraft:block/oak_log_top",
+    "leaves": "environmentalclutter:block/twig_leaves",
+    "particle": "minecraft:block/oak_log"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        1.0,
+        6
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            3,
+            0,
+            4,
+            8
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "north": {
+          "uv": [
+            4,
+            0,
+            5,
+            8
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            5,
+            8
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ],
+          "texture": "#end"
+        },
+        "west": {
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ],
+          "texture": "#end"
+        }
+      },
+      "name": "low_a"
+    },
+    {
+      "from": [
+        4,
+        0,
+        8
+      ],
+      "to": [
+        13,
+        1.04,
+        9
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            9,
+            0,
+            10,
+            9
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "north": {
+          "uv": [
+            11,
+            0,
+            12,
+            9
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11,
+            0,
+            12,
+            9
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ],
+          "texture": "#end"
+        },
+        "west": {
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ],
+          "texture": "#end"
+        }
+      },
+      "name": "low_b",
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          8.5,
+          0,
+          8.5
+        ]
+      }
+    },
+    {
+      "from": [
+        6,
+        1.06,
+        4
+      ],
+      "to": [
+        7,
+        2.06,
+        11
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            9,
+            0,
+            10,
+            7
+          ],
+          "texture": "#tex"
+        },
+        "east": {
+          "uv": [
+            11,
+            0,
+            12,
+            7
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            11,
+            0,
+            12,
+            7
+          ],
+          "texture": "#tex",
+          "rotation": 90
+        },
+        "north": {
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ],
+          "texture": "#end"
+        },
+        "south": {
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ],
+          "texture": "#end"
+        },
+        "down": {
+          "uv": [
+            9,
+            0,
+            10,
+            7
+          ],
+          "texture": "#tex"
+        }
+      },
+      "name": "on_top"
+    },
+    {
+      "name": "leaf_0_0",
+      "from": [
+        8.26,
+        0,
+        6
+      ],
+      "to": [
+        9.26,
+        0.6,
+        7
+      ],
+      "faces": {
+        "south": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "leaf_1_2",
+      "from": [
+        9.98,
+        0,
+        9
+      ],
+      "to": [
+        10.98,
+        0.6,
+        10
+      ],
+      "faces": {
+        "south": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          8.5,
+          0,
+          8.5
+        ]
+      }
+    },
+    {
+      "name": "leaf_new_a",
+      "from": [
+        3.46,
+        0,
+        6
+      ],
+      "to": [
+        4.46,
+        0.6,
+        7
+      ],
+      "faces": {
+        "south": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "leaf_new_b",
+      "from": [
+        8.0,
+        0,
+        7
+      ],
+      "to": [
+        9.0,
+        0.6,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#leaves",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#leaves",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          8.5,
+          0,
+          8.5
+        ]
+      }
+    }
+  ],
+  "render_type": "minecraft:solid"
+}
