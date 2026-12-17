@@ -1,2 +1,2 @@
 # EnvironmentalClutter
-a sort of remake of project vibrant journeys but with my own twist :D
+adds stuff to the overworld wowow wowowowow
